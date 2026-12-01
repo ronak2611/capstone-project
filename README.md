@@ -47,7 +47,7 @@ This project applies core Python programming fundamentals:
 
 ## 🗄️ Files Used
 
-1. **`main.py` (Main Program Script)**
+1. **`Library Management.py` (Main Program Script)**
    * Contains the core menu-driven `while` loop (`Options 1–6` and `0` to exit) and handles all user interactions.
    * Loads book records into a Python dictionary at start-up, performs CRUD operations (Add, Search, Update), manages book issuing/returns, and calculates the **Total Inventory Value** in **Rs**.
 
