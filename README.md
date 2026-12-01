@@ -66,7 +66,7 @@ This project applies core Python programming fundamentals:
 2. Clone or download this repository.
 3. Open a terminal in the project folder and run:
    ```bash
-   python main.py
+   Library Management.py
    ```
 4. Follow the on-screen menu prompts (`1`–`6` to perform actions, `0` to exit).
 
